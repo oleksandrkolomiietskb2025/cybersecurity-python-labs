@@ -5,3 +5,7 @@ ruff==0.16.10
 uvicorn==0.54.0
 pytest==9.2.0
 requests==2.34.2
+beautifulsoup4==4.15.0
+numpy==2.5.4
+pandas==3.0.6
+scipy==1.18.1
